@@ -121,7 +121,7 @@ class Zend_Pdf_Cmap_ByteEncoding extends Zend_Pdf_Cmap
      * Keys are Unicode character codes (integers)
      *
      * This functionality is partially covered by glyphNumbersForCharacters(getCoveredCharacters())
-     * call, but this method do it in more effective way (prepare complete list instead of searching
+     * call, but this method does it in a more effective way (prepare complete list instead of searching
      * glyph for each character code).
      *
      * @internal

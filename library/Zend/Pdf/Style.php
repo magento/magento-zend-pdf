@@ -23,7 +23,7 @@
 /**
  * Style object.
  * Style object doesn't directly correspond to any PDF file object.
- * It's utility class, used as a container for style information.
+ * It's a utility class, used as a container for style information.
  * It's used by Zend_Pdf_Page class in draw operations.
  *
  * @package    Zend_Pdf
@@ -58,7 +58,7 @@ class Zend_Pdf_Style
 
     /**
      * Array which describes line dashing pattern.
-     * It's array of numeric:
+     * It's an array of numeric values:
      * array($on_length, $off_length, $on_length, $off_length, ...)
      *
      * @var array
