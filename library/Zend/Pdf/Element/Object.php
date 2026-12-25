@@ -228,10 +228,10 @@ class Zend_Pdf_Element_Object extends Zend_Pdf_Element
             return $processed[$id];
         }
 
-        // Create obect with null value and register it in $processed container
+        // Create object with null value and register it in $processed container
         $processed[$id] = $clonedObject = $factory->newObject(new Zend_Pdf_Element_Null());
 
-        // Pecursively process actual data
+        // Recursively process actual data
         $clonedObject->_value = $this->_value->makeClone($factory, $processed, $mode);
 
         if ($clonedObject->_value instanceof Zend_Pdf_Element_Null) {

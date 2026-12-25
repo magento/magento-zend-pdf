@@ -128,12 +128,12 @@ class Zend_Pdf_Element_String extends Zend_Pdf_Element
                         $chunkOut .= '\\f';
                         break;
 
-                    // '(' - left paranthesis
+                    // '(' - left parenthesis
                     case 40:
                         $chunkOut .= '\\(';
                         break;
 
-                    // ')' - right paranthesis
+                    // ')' - right parenthesis
                     case 41:
                         $chunkOut .= '\\)';
                         break;
@@ -144,7 +144,7 @@ class Zend_Pdf_Element_String extends Zend_Pdf_Element
                         break;
 
                     default:
-                        // This code is never executed extually
+                        // This code is never actually executed
                         //
                         // Don't use non-ASCII characters escaping
                         // if ($nextCode >= 32 && $nextCode <= 126 ) {
@@ -182,10 +182,10 @@ class Zend_Pdf_Element_String extends Zend_Pdf_Element
 
         $offset = 0;
         while ($offset < strlen($str)) {
-            // Searche for the next escaped character/sequence
+            // Search for the next escaped character/sequence
             $escapeCharOffset = strpos($str, '\\', $offset);
             if ($escapeCharOffset === false  ||  $escapeCharOffset == strlen($str) - 1) {
-                // There are no escaped characters or '\' char has came at the end of string
+                // There are no escaped characters or '\' char has come at the end of string
                 $outEntries[] = substr($str, $offset);
                 break;
             } else {
@@ -220,12 +220,12 @@ class Zend_Pdf_Element_String extends Zend_Pdf_Element
                         $outEntries[] = "\x0C";
                         break;
 
-                    // '\\(' - left paranthesis
+                    // '\\(' - left parenthesis
                     case '(':
                         $outEntries[] = '(';
                         break;
 
-                    // '\\)' - right paranthesis
+                    // '\\)' - right parenthesis
                     case ')':
                         $outEntries[] = ')';
                         break;
